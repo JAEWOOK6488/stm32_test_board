@@ -713,46 +713,6 @@
 		)
 		(uuid "efbd34e0-214e-4170-8fca-4f95734dc71d")
 	)
-	(label "OUT_LED2"
-		(at 101.6 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3e0f41c0-cd51-4017-a85c-4837e68a88d8")
-	)
-	(label "OUT_LED4"
-		(at 101.6 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "835cf341-c40d-4e8e-b8df-4e8ae6e4abf4")
-	)
-	(label "OUT_LED3"
-		(at 101.6 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d98e6689-2383-4d84-90e6-8847086448ef")
-	)
-	(label "OUT_LED1"
-		(at 101.6 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eddeebd6-8af0-4b17-9775-accdf6d2f1ea")
-	)
 	(hierarchical_label "LED_IN_1"
 		(shape input)
 		(at 101.6 49.53 0)

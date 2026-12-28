@@ -2742,6 +2742,12 @@
 		(uuid "1889d029-ade6-47ca-b545-ac90665b20de")
 	)
 	(junction
+		(at 187.96 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1cb81f94-cb55-499c-bf04-b16ab621754a")
+	)
+	(junction
 		(at 113.03 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2776,6 +2782,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2303a68-ddc9-4486-beba-ab7c1ebb0212")
+	)
+	(junction
+		(at 187.96 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8fa4631-f7d6-438a-aff6-1cb94fa12d23")
 	)
 	(junction
 		(at 113.03 172.72)
@@ -2855,6 +2867,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 53.34) (xy 187.96 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09416ba5-8a6c-40a8-a9c9-d07374d61b1a")
+	)
+	(wire
+		(pts
 			(xy 73.66 76.2) (xy 82.55 76.2)
 		)
 		(stroke
@@ -2912,6 +2934,16 @@
 			(type default)
 		)
 		(uuid "23c9c72a-9d3b-43d3-a778-e817c6ae4c11")
+	)
+	(wire
+		(pts
+			(xy 187.96 60.96) (xy 187.96 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27ea893b-e594-4c99-b1a4-e5dd9c34753e")
 	)
 	(wire
 		(pts
@@ -3115,7 +3147,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 59.69) (xy 187.96 64.77)
+			(xy 187.96 59.69) (xy 187.96 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3132,6 +3164,16 @@
 			(type default)
 		)
 		(uuid "528e581b-de3d-40c1-8a8b-9f1b32d34c70")
+	)
+	(wire
+		(pts
+			(xy 185.42 53.34) (xy 187.96 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54495c80-a1cf-40d4-86a0-bceef9cbbd22")
 	)
 	(wire
 		(pts
@@ -3255,7 +3297,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 49.53) (xy 187.96 54.61)
+			(xy 187.96 49.53) (xy 187.96 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3392,6 +3434,16 @@
 			(type default)
 		)
 		(uuid "bef135b4-27a0-4b13-97e4-efd19fb35907")
+	)
+	(wire
+		(pts
+			(xy 185.42 60.96) (xy 187.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2778e32-e543-4a58-874d-5584febff022")
 	)
 	(wire
 		(pts
@@ -3573,7 +3625,7 @@
 		)
 		(uuid "06cc4ee5-5a37-4839-89cc-35a0eeadcd56")
 	)
-	(label "LED2"
+	(label "LED1"
 		(at 64.77 50.8 0)
 		(effects
 			(font
@@ -3693,7 +3745,7 @@
 		)
 		(uuid "a1cc342f-93c4-4aa2-8b1f-c277bbd40444")
 	)
-	(label "LED3"
+	(label "LED2"
 		(at 64.77 53.34 0)
 		(effects
 			(font
@@ -3703,7 +3755,7 @@
 		)
 		(uuid "a41d89c8-b661-494a-92a3-ace6cab1a692")
 	)
-	(label "LED4"
+	(label "LED3"
 		(at 64.77 55.88 0)
 		(effects
 			(font
@@ -3713,7 +3765,7 @@
 		)
 		(uuid "af162f36-bba8-4e02-b106-7ac1ca5bcf73")
 	)
-	(label "LED1"
+	(label "LED4"
 		(at 64.77 48.26 0)
 		(effects
 			(font
@@ -5200,7 +5252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "jwj_lib:Buzzer_THT_14mm"
 			(at 189.865 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -5596,7 +5648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "stm32_test_pcb:USB_C_Receptacle_G-Switch_GT-USB-7010ASV_Chamfered"
 			(at 236.22 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5840,6 +5892,85 @@
 			(project "stm32f103c8t6"
 				(path "/bd823326-686b-4669-b4e8-652a43eb6bb4"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 185.42 57.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d624bdf-8ef6-401d-9892-a5a38178e7b5")
+		(property "Reference" "R12"
+			(at 181.356 60.706 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KR(1608)"
+			(at 183.388 57.404 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 184.404 56.896 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 185.42 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "65ba119a-d5d8-477c-882b-221d219e7860")
+		)
+		(pin "1"
+			(uuid "72c6f994-8e4b-49ab-8b7b-0158ffa60cb6")
+		)
+		(instances
+			(project "stm32f103c8t6"
+				(path "/bd823326-686b-4669-b4e8-652a43eb6bb4"
+					(reference "R12")
 					(unit 1)
 				)
 			)
